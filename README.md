@@ -1,0 +1,1 @@
+# auto_kabu_daytrade
